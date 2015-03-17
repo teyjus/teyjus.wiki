@@ -89,16 +89,14 @@ The declarations in a signature file must satisfy certain properties in addition
   * The intended effect of `accum_sig` declarations is to include the declarations in the named signatures in the signature being generated from the text in the present file. Thus, `accum_sig` functions in a manner similar to _#include_ in C. The possible interactions between sibling accumulated signatures and the accumulating signature are discussed further below.
 
   * Kind declarations are those expressions in the category `<Sign-Decl>` that begin with the token kind. The purpose of these declarations is to identify sorts and type constructors that may be used in determining types for constants and variables. Thus a declaration of the form
-```
-           kind  foo  type -> ... -> type
-```
+
+    `kind  foo  type -> ... -> type`
 
     with n+1 occurrences of type identifies foo as a type constructor of arity n. (If n is 0 the object identified is a sort.) Note that there are restrictions built into the grammar rules on the syntax of tokens that can be identified as sorts and type constructors.
 
   * Type abbreviation declarations are those expressions in the category `<Sign-Decl>` that begin with the token _typeabbrev_. The purpose of these declarations is to identify names that can be used as shorthands in type expressions. These names can also be parameterized. For example, a declaration of the form
-```
-          typeabbrev   (bar A)   list A -> list A
-```
+
+    `typeabbrev   (bar A)   list A -> list A`
 
     allows _(bar int)_ to be used as an abbreviation for the expression _list int -> list int_ in the type expressions described below. There is a restriction on the type expressions that figure in such a declaration: any variable that is used in them must have been identified as a "parameter" of the name that is being identified as an abbreviation. This explanation has a "forward reference": in assumes an understanding of type expressions that appears later in this sequence.
 
@@ -106,7 +104,7 @@ The declarations in a signature file must satisfy certain properties in addition
 
   * Type declarations are those expressions in the category `<Sign-Decl>` that begin with the token _type_. Type declarations identify term constants with their associated types. Note that the constants for which types can be so declared have a limited syntax. In particular, they should not begin with an uppercase letter or the underscore (`_`) character.
 
-  * Type expressions are constructed, as expected, from type constants, type variables and the arrow type constructor written as _->_. Tokens appearing in such expressions are classified as type variables or type constants depending on whether or not they begin with an uppercase letter or the underscore (`_`) character. In understanding the structure of potentially ambiguous type expressions, the following convention is to be used: the application of a type constructor to types is left associative and has higher precedence than the construction of an arrow type; i.e. _(tc ty1 ... tyn -> sort)_ is read as _((...(tc ty1)...tyn) -> sort)_.
+  * Type expressions are constructed, as expected, from type constants, type variables and the arrow type constructor written as `_ -> _`. Tokens appearing in such expressions are classified as type variables or type constants depending on whether or not they begin with an uppercase letter or the underscore (`_`) character. In understanding the structure of potentially ambiguous type expressions, the following convention is to be used: the application of a type constructor to types is left associative and has higher precedence than the construction of an arrow type; i.e. `tc ty1 ... tyn -> sort` is read as `((...(tc ty1)...tyn) -> sort)`.
 
   * A requirement for a type-expression to be well-formed is that every type constant that appears in it and that is not built-in must be previously defined. In determining this, (a) every sort, type constructor and type abbreviation defined in an accumulated or used signature is assumed to be available before any type expression in this signature is processed, (b) every sort and type constructor defined in this signature is assumed to be available before the type expression in any type abbreviation declaration is processed, (c) type abbreviations introduced by declarations physically preceding another such declaration are assumed to be available in interpreting the type expression in the new type abbreviation declaration and (d) every sort, type constructor and type abbreviation defined by a declaration in the signature is assumed to be available at the type a type declaration is processed.
 
@@ -115,9 +113,8 @@ The declarations in a signature file must satisfy certain properties in addition
   * A well-formed type expression denotes the type that is obtained by replacing each type abbreviation used within it by the fully expanded type expression that it corresponds to; what is meant by "expansion" in this context is discussed informally in the comment explaining type abbreviations and we expect that this notion is unambiguously understood at this point.
 
   * Operator declarations are those expressions in the category `<Sign-Decl>` that are further characterized by the form
-```
-       	 <Fixity> <Ids> <SmallInt> '.' 
-```
+
+    `<Fixity> <Ids> <SmallInt> '.'`
 
     Such declarations identify relevant (term) constants as being infix, prefix or postfix operators that are not associative, left associative or right associative and having a specified precedence. Types of constants that are defined as operators must be consistent with their interpretation as such.
 
