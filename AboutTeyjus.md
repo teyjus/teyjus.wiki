@@ -4,9 +4,8 @@ The name "Teyjus" is used interchangeably for a family of systems and a project 
 
 The various links below provide more information about different aspects of Teyjus as a system and as a project.
 
-| LambdaProlog | A Brief Description of Lambda Prolog |
-|:-------------|:-------------------------------------|
-| AbstractMachine | An Overview of the Lambda Prolog Abstract Machine |
-| SystemOverview | An Overview of the Teyjus System |
-| PeopleInvolved | The People Involved in the Project |
-| TheName | About the Name "Teyjus" |
+* [A Brief Description of Lambda Prolog](LambdaProlog)
+* [An Overview of the Lambda Prolog Abstract Machine](AbstractMachine)
+* [An Overview of the Teyjus System](SystemOverview)
+* [The People Involved in the Project](PeopleInvolved)
+* [About the Name "Teyjus"](TheName)
