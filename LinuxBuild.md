@@ -18,4 +18,4 @@ From a command shell, navigate to the directory which contains the downloaded Te
 
 If you want to work on the code of Teyjus, you will need a few more tools in order to run the automated tests. In particular, you need `perl` and `diff`, both of which are standard on most Linux distributions.
 
-You should also obtain the full source code of Teyjus from the [subversion repository](http://code.google.com/p/teyjus/source/checkout). You can then run the automated tests with the command `omake test`.
+You should also obtain the full source code of Teyjus from the [GitHub](https://github.com/teyjus/teyjus). You can then run the automated tests with the command `omake test`.

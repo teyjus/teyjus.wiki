@@ -35,7 +35,7 @@ If you want to work on the code of Teyjus, you will need a few more tools in ord
   * [Perl](http://http://www.activestate.com/store/activeperl)
   * [DiffUtils](http://gnuwin32.sourceforge.net/packages/diffutils.htm)
 
-You should also obtain the full source code of Teyjus from the [subversion repository](http://code.google.com/p/teyjus/source/checkout). You can then run the automated tests by running the following command at the command line in the /source directory:
+You should also obtain the full source code of Teyjus from the [GitHub](https://github.com/teyjus/teyjus). You can then run the automated tests by running the following command at the command line in the /source directory:
 ```
   omake test
   omake compiler-test

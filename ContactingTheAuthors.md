@@ -1,6 +1,6 @@
 # Contacting the Authors #
 
-The _Teyjus_ project aspires to a truly open perspective and has the objective of developing ideas and software that are meant for free public use. In keeping with this spirit, it also encourages the participation of members of the larger research community. The project members would be happy to receive feedback in the form of bug reports or suggestions for improvement from the users of the _Teyjus_ system. Such feedback would typically be provided through the [Issues](http://code.google.com/p/teyjus/issues/list) forum.
+The _Teyjus_ project aspires to a truly open perspective and has the objective of developing ideas and software that are meant for free public use. In keeping with this spirit, it also encourages the participation of members of the larger research community. The project members would be happy to receive feedback in the form of bug reports or suggestions for improvement from the users of the _Teyjus_ system. Such feedback would typically be provided through the [issue tracker](https://github.com/teyjus/teyjus/issues).
 
 You are, of course, also welcome to contact current project members concerning specific ideas or details underlying the system or if you would like to contribute to its development. While you can approach any team member with such questions, here is a guide to the best possible contact for particular kinds of issues:
 
