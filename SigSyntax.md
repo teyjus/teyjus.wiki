@@ -119,7 +119,7 @@ The declarations in a signature file must satisfy certain properties in addition
        	 <Fixity> <Ids> <SmallInt> '.' 
 ```
 
-> Such declarations identify relevant (term) constants as being infix, prefix or postfix operators that are not associative, left associative or right associative and having a specified precedence. Types of constants that are defined as operators must be consistent with their interpretation as such.
+    Such declarations identify relevant (term) constants as being infix, prefix or postfix operators that are not associative, left associative or right associative and having a specified precedence. Types of constants that are defined as operators must be consistent with their interpretation as such.
 
   * Exportdef and useonly declarations are expressions in the `<Sign-Decl>` category that begin with the tokens exportdef and useonly, respectively. exportdef and useonly declarations must pertain to predicate constants only, i.e. constants with a target type o. exportdef declarations identify the relevant constants as ones whose definitions emanating from the module associated with the signature must not change. useonly declarations play a complementary role: these identify predicates that might be used in the module associated with the signature but whose definitions cannot be further refined there. exportdef and useonly declarations can also identify types with the relevant constants. In this case, the type expressions must satisfy all the requirements required of them relative to type declarations of the usual form.
 
