@@ -4,8 +4,8 @@ As a language, Lambda Prolog contains some capabilities previously unknown to pr
 
 If you have interesting examples of Lambda Prolog use to contribute, we would be glad to have them. Please format these in a manner that you think best brings out the important concepts, put all the material in one directory linking to it from an index.html file and send a tarred version of the directory to `[`gopalan atsign cs dot umn dot edu`]`. Of course, please make sure that your programs actually run under Teyjus and that your Web material 'works' before sending these on!
 
-  * [Representing and Manipulating Formulas](ManipulatingFormulas.md), based on material in Higher-Order Logic Programming by Gopalan Nadathur and Dale Miller.
+  * [Representing and Manipulating Formulas](ManipulatingFormulas), based on material in Higher-Order Logic Programming by Gopalan Nadathur and Dale Miller.
 
-  * [Representing and Manipulating Programs](ManipulatingPrograms.md), based on material in Higher-Order Logic Programming by Gopalan Nadathur and Dale Miller.
+  * [Representing and Manipulating Programs](ManipulatingPrograms), based on material in Higher-Order Logic Programming by Gopalan Nadathur and Dale Miller.
 
-  * [An interactive theorem prover implemented in Lambda Prolog](TheoremProver.md), adapted from work done by Amy Felty.
+  * [An interactive theorem prover implemented in Lambda Prolog](TheoremProver), adapted from work done by Amy Felty.
