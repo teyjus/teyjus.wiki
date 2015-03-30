@@ -1,6 +1,6 @@
 # Logical Constants and Primitive Goals in Teyjus #
 
-The following constants are recognized by the Teyjus parser as logical constants or primitive goals; the types and interpretations of these symbols are indicated alongside them. Some of the symbols listed are treated as keywords (see the wiki on the [Characterization of Tokens in Teyjus](TeyjusTokens.md)) and so cannot be redefined. Others can be redefined by type declarations in user programs.
+The following constants are recognized by the Teyjus parser as logical constants or primitive goals; the types and interpretations of these symbols are indicated alongside them. Some of the symbols listed are treated as keywords (see the wiki on the [Characterization of Tokens in Teyjus](TeyjusTokens)) and so cannot be redefined. Others can be redefined by type declarations in user programs.
 
 ```
    true       of type o, representing the true proposition.
