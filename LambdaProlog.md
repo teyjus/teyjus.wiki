@@ -39,4 +39,4 @@ programs. There is some divergence in the language treated between
 different implementations of Lambda Prolog, so you
 may want also to pay attention to the particular rendition of these
 examples into code for the Teyjus system. If you are already familiar
-with Lambda Prolog but want to understand how to program using the _Teyjus_ system, you might want to proceed to the page that describes [the general structure of programs in Teyjus](ProgramStructure.md) and, subsequently to the page that specifies [the syntax supported by Teyjus](TeyjusPrograms.md).
+with Lambda Prolog but want to understand how to program using the _Teyjus_ system, you might want to proceed to the page that describes [the general structure of programs in Teyjus](ProgramStructure) and, subsequently to the page that specifies [the syntax supported by Teyjus](TeyjusPrograms).
