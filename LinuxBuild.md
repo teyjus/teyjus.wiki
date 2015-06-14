@@ -12,7 +12,7 @@ You will also need the programs `gcc`, (and the related `gcc-c++`), `flex`, and 
 
 ## Building Teyjus ##
 
-From a command shell, navigate to the directory which contains the downloaded Teyjus code (`teyjus/source`) and execute `omake all`. This will create the programs `tjcc`, `tjsim`, `tjlink`, `tjdepend`, and `tjdis`. You should add the directory with these files to your path. Alternatively you can install Teyjus simply by copying these programs to your preferred installation directory. For example, `cp tj* /usr/bin/local`.
+From a command shell, navigate to the directory which contains the downloaded (`git clone https://github.com/teyjus/teyjus/`) Teyjus code (which would be `teyjus`, not `teyjus/source`) and execute `omake all`. This will create the programs `tjcc`, `tjsim`, `tjlink`, `tjdepend`, and `tjdis`. You should add the directory with these files to your path. Alternatively you can install Teyjus simply by copying these programs to your preferred installation directory. For example, `cp tj* /usr/bin/local`.
 
 ## For Teyjus Developers ##
 
