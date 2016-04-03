@@ -93,6 +93,7 @@ substring
 int\_to\_string
 
 > of type int -> string. When evaluated, the result returned is a string rendition of the integer value of the first argument.
+
 real\_to\_string
 
 > of type real -> string. When evaluated, the result returned is a string rendition of the real value of the first argument.
