@@ -105,6 +105,7 @@ std\_in
 std\_out
 
 > of type out\_stream, representing the standard output stream
+
 std\_err
 
 > of type out\_stream, representing the standard error stream
