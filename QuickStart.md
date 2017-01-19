@@ -12,3 +12,8 @@ This wiki will assume a knowledge of Prolog and then will
 
   * explain the intended paradigm for the modularity constructs, especially accumulation, the role of signatures and the purpose of _exportdef_ and _useonly_ annotations
 
+## Alwen Tiu's lecture notes
+
+Alwen Tiu held lectures on *Programming in Higher-Order Logic* at the ANU (Australian National University) "Summer School in Logic" 2011 (and maybe in the years thereafter?)
+
+The material can be found [here](http://users.cecs.anu.edu.au/%7Etiu/teaching/lss/).
