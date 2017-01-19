@@ -34,4 +34,4 @@ This will load `<modname>.lp` and allow you to perform queries on it. It is also
 
 ## Putting it Together ##
 
-As your project grows, you may find it difficult to keep track of which modules need to be recompiled after each change. TeyjusMakefiles provides a Makefile which will automatically handle all such dependencies.
+As your project grows, you may find it difficult to keep track of which modules need to be recompiled after each change. [This page](/teyjus/teyjus/wiki/TeyjusMakefiles) provides a Makefile which will automatically handle all such dependencies.
