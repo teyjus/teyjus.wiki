@@ -17,3 +17,11 @@ This wiki will assume a knowledge of Prolog and then will
 Alwen Tiu held lectures on *Programming in Higher-Order Logic* at the ANU (Australian National University) "Summer School in Logic" 2011 (and maybe in the years thereafter?)
 
 The material can be found [here](http://users.cecs.anu.edu.au/%7Etiu/teaching/lss/).
+
+The course touches on:
+
+1. Intuitionistic logic, proof theory, sequent calculus, λ-calculus.
+1. First-order intuitionistic logic, uniform provability, first-order Horn clauses, abstract logic programming.
+1. First-order unification, higher-order Horn clauses, overview of λProlog.
+1. Higher-order unification, examples of higher-order programming.
+1. Hereditary Harrop formulae, hypothetical and generic judgments, module and abstract data types, encoding of a functional language.
