@@ -9,5 +9,8 @@
      * [dvi](http://www-users.cs.umn.edu/~gopalan/papers/holp.dvi)
   * 1997: **A Tutorial on Lambda Prolog and its Applications to Theorem Proving**, Amy Felty. Bell Labs, Lucent Technologies. September 1997 (Presentation slides).
      * [pdf](http://www.lix.polytechnique.fr/~dale/lProlog/felty-tutorial-lprolog97.pdf)
+  * 1998: **A Pragmatic Reconstruction of Lambda Prolog**, Catherine Belleannée, Pascal Brisset, Olivier Ridoux, in _The Journal of Logic Programming_, Volume 41, Issue 1, October 1999, Pages 67–-102. This is a rewritten version of _Rapport de Recherche n° 2390, Octobre 1994, INRIA Rennes_. 
+     * [INRIA HAL](https://hal.inria.fr/INRIA/hal-00934033) (resource only?)
+     * [Elsevier/ScienceDirect](http://www.sciencedirect.com/science/article/pii/S0743106698100389) (free pdf)
   * 2005: **Logic and Logic Programming: A Personal Account**, Dale Miller, INRIA and LIX/Ecole Polytechnique, France, 22 November 2005. Prepared for the Newsletter of the Association for Logic Programming. 
     * [pdf](http://www.lix.polytechnique.fr/Labo/Dale.Miller/papers/personal-perspective06.pdf)
