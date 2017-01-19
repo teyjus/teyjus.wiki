@@ -13,3 +13,5 @@ You are, of course, also welcome to contact current project members concerning s
 * _Xiaochu Qi_ (xqi atsign cs dot umn dot edu) -- if you want the low-down on the virtual machine, the compiler, the treatment of portability issues and the code that realizes these various aspects; in short if you want any information about the real heart of the _Teyjus_ system
 
 * _Zachary Snow_ (zacharysnow atsign gmail dot com) -- for questions about the front-end of the compiler, the treatment of types or if you would like to hear about the ongoing project aimed at implementing _Twelf_ using the _Lambda Prolog_ machine
+
+Next: [Acknowledgement of Grant Support](/teyjus/teyjus/wiki/ProjectSupport)
