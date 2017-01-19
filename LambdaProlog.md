@@ -1,3 +1,5 @@
+# A Brief Description of Lambda Prolog
+
 Lambda Prolog is a logic programming language that is based on the
 intuitionistic theory of _higher-order hereditary Harrop
 formulas_. This class of formulas
@@ -39,3 +41,5 @@ examples into code for the Teyjus system, see also the page on the
 [special characteristics of the Teyjus implementation](/teyjus/teyjus/wiki/TeyjusSpecials).
 
 If you are already familiar with Lambda Prolog but want to understand how to program using the _Teyjus_ system, you might want to proceed to the page that describes [the general structure of programs in Teyjus](ProgramStructure) and, subsequently to the page that specifies [the syntax supported by Teyjus](TeyjusPrograms).
+
+Next: [Special Characteristics of the Teyjus Implementation](/teyjus/teyjus/wiki/TeyjusSpecials)
