@@ -1,6 +1,11 @@
 # Literature
 
+  * 1988: **Lambda-Prolog de A à Z... ou presque**, Olivier Ridoux, Habilitation à Diriger les Recherches, Université de Rennes 1, 1988. (PhD thesis in french)
+     * [pdf](ftp://ftp.irisa.fr/techreports/habilitations/ridoux.pdf)
+     * [ps](ftp://ftp.irisa.fr/techreports/habilitations/ridoux.ps.gz)
+     * [html](http://www.irisa.fr/lande/ridoux/LPAZ/lpaz_html.html) (hit by web entropy)
   * 1994: **Higher-Order Logic Programming**, Gopalan Nadathur and Dale Miller, in _Handbook of Logic in Artificial Intelligence and Logic Programming_, D. M. Gabbay, C. J. Hogger and J. A. Robinson (eds.), Oxford University Press, January 1998, pages 499--590.
-     * [dvi](http://www-users.cs.umn.edu/~gopalan/papers/holp.dvi), [ps](http://www-users.cs.umn.edu/~gopalan/papers/holp.ps)
+     * [ps](http://www-users.cs.umn.edu/~gopalan/papers/holp.ps)
+     * [dvi](http://www-users.cs.umn.edu/~gopalan/papers/holp.dvi)
   * 2005: **Logic and Logic Programming: A Personal Account**, Dale Miller, INRIA and LIX/Ecole Polytechnique, France, 22 November 2005. Prepared for the Newsletter of the Association for Logic Programming. 
     * [pdf](http://www.lix.polytechnique.fr/Labo/Dale.Miller/papers/personal-perspective06.pdf)
