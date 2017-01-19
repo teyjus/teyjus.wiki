@@ -25,11 +25,8 @@ programs, proofs and types.
 
 It is beyond the (present) scope of this manual to provide a
 comprehensive introduction to Lambda Prolog or to its underlying
-theory. If you are interested learning more about these aspects, one
-place to look may be the paper
-
-  * G. Nadathur and D. Miller, Higher-Order Logic Programming, in _Handbook of Logic in Artificial Intelligence and Logic Programming_, D. M. Gabbay, C. J. Hogger and J. A. Robinson (eds.), Oxford University Press, January 1998, pages 499--590. ([dvi](http://www-users.cs.umn.edu/~gopalan/papers/holp.dvi)) ([ps](http://www-users.cs.umn.edu/~gopalan/papers/holp.ps))
-
+theory. If you are interested learning more about these aspects, check
+out the entries under [Literature](/teyjus/teyjus/wiki/Literature).
 
 The distribution material also contains several examples of Lambda
 Prolog code with pointers to papers describing conceptual aspects of the
@@ -38,5 +35,7 @@ some of these examples in depth before you begin writing your own
 programs. There is some divergence in the language treated between
 different implementations of Lambda Prolog, so you
 may want also to pay attention to the particular rendition of these
-examples into code for the Teyjus system. If you are already familiar
-with Lambda Prolog but want to understand how to program using the _Teyjus_ system, you might want to proceed to the page that describes [the general structure of programs in Teyjus](ProgramStructure) and, subsequently to the page that specifies [the syntax supported by Teyjus](TeyjusPrograms).
+examples into code for the Teyjus system, see also the page on the
+[special characteristics of the Teyjus implementation](/teyjus/teyjus/wiki/TeyjusSpecials).
+
+If you are already familiar with Lambda Prolog but want to understand how to program using the _Teyjus_ system, you might want to proceed to the page that describes [the general structure of programs in Teyjus](ProgramStructure) and, subsequently to the page that specifies [the syntax supported by Teyjus](TeyjusPrograms).
