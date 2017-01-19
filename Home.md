@@ -24,17 +24,20 @@ unification.
 Support for the work reported on this page and for the development of facilities that are available through it has been provided primarily by the National Science Foundation under the grant CCF-0429572. This work is a continuation of earlier research funded by the NSF grants CCR-8905825, CCR-9208465, CCR-9596119, CCR-9803849 and CCR-0096322. Opinions, findings and conclusions or recommendations that are manifest in this material are those of the project participants and do not necessarily reflect the views of the NSF.
 
 ## Wiki Contents ##
-* [About Teyjus](/teyjus/teyjus/wiki/AboutTeyjus)
+
+* About Teyjus
+  * [Teyjus - An Implementation of Lambda Prolog](/teyjus/teyjus/wiki/AboutTeyjus)
+  * [A Brief Description of Lambda Prolog](/teyjus/teyjus/wiki/LambdaProlog)
+  * [Special Characteristics of the Teyjus Implementation](/teyjus/teyjus/wiki/TeyjusSpecials)
   * [About the Name "Teyjus"](/teyjus/teyjus/wiki/TheName)
   * [People Involved in the Project](/teyjus/teyjus/wiki/PeopleInvolved)
   * [Contacting the Authors](/teyjus/teyjus/wiki/ContactingTheAuthors)
   * [Acknowledgement of Grant Support](/teyjus/teyjus/wiki/ProjectSupport)
-  * [A Brief Description of λProlog](/teyjus/teyjus/wiki/LambdaProlog)
 * [A Tutorial Introduction to Programming using the Teyjus System (to be done)](/teyjus/teyjus/wiki/QuickStart)
+  * [Literature](/teyjus/teyjus/wiki/Literature)
 * [An Overview of the Teyjus System](/teyjus/teyjus/wiki/SystemOverview)
   * [A Manual for the Teyjus Implementation of Lambda Prolog](/teyjus/teyjus/wiki/TeyjusManual) (just a set of links)
   * [An Overview of the Virtual Machine Underlying Teyjus](/teyjus/teyjus/wiki/AbstractMachine)
-  * [Special Characteristics of the Teyjus Implementation](/teyjus/teyjus/wiki/TeyjusSpecials) (previously in "syntax")
   * [The Structure of Teyjus Programs](/teyjus/teyjus/wiki/ProgramStructure)
   * [The Syntax of Teyjus Programs](/teyjus/teyjus/wiki/TeyjusPrograms)
     * [The Characterization of Tokens](/teyjus/teyjus/wiki/TeyjusTokens)
