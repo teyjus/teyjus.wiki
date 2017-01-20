@@ -14,3 +14,5 @@
      * [Elsevier/ScienceDirect](http://www.sciencedirect.com/science/article/pii/S0743106698100389) (free pdf)
   * 2005: **Logic and Logic Programming: A Personal Account**, Dale Miller, INRIA and LIX/Ecole Polytechnique, France, 22 November 2005. Prepared for the Newsletter of the Association for Logic Programming. 
     * [pdf](http://www.lix.polytechnique.fr/Labo/Dale.Miller/papers/personal-perspective06.pdf)
+  * 2012: **CSci 8980, Fall 2012: Specifying and Reasoning About Computational Systems - The Logic Programming Language λProlog** Gopalan Nadathur, Fall 2012 (Presentation slides)
+    * [pdf](http://www-users.cs.umn.edu/~gopalan/courses/8980-cl/resources/lectures/lprolog.pdf)
