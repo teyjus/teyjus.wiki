@@ -16,7 +16,7 @@ This wiki will assume a knowledge of Prolog and then will
 
 Alwen Tiu held lectures on *Programming in Higher-Order Logic* at the ANU (Australian National University) "Summer School in Logic" 2011 (and maybe in the years thereafter?)
 
-The material can be found [here](http://users.cecs.anu.edu.au/%7Etiu/teaching/lss/).
+The material can be found [here](https://web.archive.org/web/20170314020536/http://users.cecs.anu.edu.au/~tiu/teaching/lss/index.html).
 
 The course touches on:
 
