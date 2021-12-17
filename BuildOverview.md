@@ -1,14 +1,14 @@
 # Downloading Teyjus #
 
-The source distribution and Windows installer are available on the [releases page](https://github.com/teyjus/teyjus/releases).
+The source distribution and Windows installer are available on the [releases page](https://linkify.me/hlkWCbr).
 
 # How to Build Teyjus #
 
 Teyjus is designed to work on many architectures and operating systems.
 
   * [Linux and Mac OS X](LinuxBuild)
-  * [Windows via Cygwin toolchain](CygwinBuild)
-  * [Windows via Microsoft toolchain](MicrosoftBuild)
+  * [Windows via Cygwin toolchain](https://linkify.me/jFkTc1y)
+  * [Windows via Microsoft toolchain](https://linkify.me/jFkTc1y)
 
 Windows users may use either the Cygwin or Microsoft toolchain, though users with no preference should follow the Cygwin instructions as they are slightly simpler and correspond closer to the Linux instructions.
 
