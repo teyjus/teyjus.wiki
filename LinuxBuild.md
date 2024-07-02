@@ -4,8 +4,8 @@ The instructions describe how to build and install Teyjus on a Linux or similar 
 
 ## Required Software ##
 
-  * [OCaml](http://caml.inria.fr/download.en.html)
-  * [OMake](http://omake.metaprl.org/download.html)
+  * [OCaml](https://ocaml.org/)
+  * [OMake](http://projects.camlcity.org/projects/omake.html)
   * The Teyjus source distribution
 
 You will also need the programs `gcc`, (and the related `gcc-c++`), `flex`, and `bison` which are standard on most Linux distributions.
